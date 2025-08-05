@@ -1,0 +1,31 @@
+<html>
+
+<head>
+    <title>Map and Sort Array</title>
+</head>
+
+<body>
+
+    <h2>Map and Sort Array</h2>
+    <div id="output"></div>
+
+    <script>
+        let numbers = [5, 2, 8, 1, 4];
+
+        let mappedArray = numbers.map(num => num * 3);
+
+        let ascending = [...mappedArray].sort((a, b) => a - b); 
+
+        let descending = [...mappedArray].sort((a, b) => b - a);
+
+        let output = "<strong>Original Array:</strong> " + numbers.join(", ") + "<br>";
+        output += "<strong>Mapped Array (× 3):</strong> " + mappedArray.join(", ") + "<br>";
+        output += "<strong>Ascending Order:</strong> " + ascending.join(", ") + "<br>";
+        output += "<strong>Descending Order:</strong> " + descending.join(", ");
+
+        document.getElementById("output").innerHTML = output;
+    </script>
+
+</body>
+
+</html>
